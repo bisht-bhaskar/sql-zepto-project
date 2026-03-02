@@ -12,3 +12,5 @@ Reproducible steps: included connection instructions, sample queries, and expect
 Deliverables: ready-to-run SQL scripts, examples of EDA queries, and a short checklist for data validation and ETL readiness.
 
 Skills demonstrated: SQL (MySQL), data profiling, query optimization, documentation and reproducible analysis.
+
+Here is the direct link to my project: https://github.com/bisht-bhaskar/sql-zepto-project/blob/main/zepto%20sql%20project.sql
